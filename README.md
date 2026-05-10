@@ -1,3 +1,5 @@
+⚠️ Bridge fork — to be migrated to devancoders org by 2026-06-09
+
 # TriliumNext MCP Server
 
 A Model Context Protocol (MCP) server for interacting with [TriliumNext](https://github.com/TriliumNext/Notes) via its ETAPI. Enables LLMs to create, read, update, and organize notes — including embedding images and files directly into note content.
